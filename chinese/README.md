@@ -50,7 +50,7 @@ Changed from `dictionary.txt`, first in November 2026:
 
 # Pronunciation recordings: audio/ and audio.js
 
-`audio/` holds a recording for each word and learnable part the app teaches, as 64 kbit/s MP3 files; `audio.js` defines `AUDIO`, which maps each word's or part's characters (simplified and traditional) to its file name.
+`audio/` holds a recording for each word and learnable part the app teaches, as 64 kbit/s MP3 files; `audio.js` defines `AUDIO`, which maps each word's or part's characters (simplified and traditional) to its file name. A key "<characters>|<pinyin>" (觉|jiào) is another pronunciation of them, for a learner who keeps one of its meanings (see `defs.js` below): its recording, or its syllables in turn, separated by spaces.
 
 ## Sources
 
@@ -69,3 +69,26 @@ Changed from audio-cmn, first in November 2026:
 The Lingua Libre recordings are converted from WAV to the same MP3 format, with the silence at the start trimmed (the end kept whole, so soft endings aren't cut) and the loudness evened out.
 
 `tools/build-audio.js` in the app's repository rebuilds the files, so the change can be repeated exactly.
+
+# Meanings: defs.js
+
+`defs.js` holds the meanings the app shows on each card, as chips the learner can keep. It defines one global, `DEFS`: for each word's or part's characters (simplified and traditional), its meanings in order.
+
+## Source
+
+- **CC-CEDICT** (https://cc-cedict.org), the community Chinese-English dictionary started by Paul Andrew Denisowski and maintained by MDBG (https://www.mdbg.net). The release of 13 December 2025, from the `cedict-json` npm package, version 1.3.20251213.
+
+## Licence
+
+Creative Commons Attribution-ShareAlike 4.0 International: `CC-BY-SA-4.0.txt` in this folder. The changed data is shared under the same licence.
+
+## Changes
+
+Changed from CC-CEDICT, first in December 2026:
+
+- Only the words in the app's word list and the parts it teaches are kept (both a word's characters must match, so 和 doesn't pick up the variants 咊 or 龢), grouped by pronunciation: the pinyin the app shows first, then the dictionary's other pronunciations (觉 jué, then jiào), with their pinyin written in tone marks. Proper nouns (capitalised pinyin, 和 He2 "Japan") are left out next to an ordinary entry.
+- Notes for specialists are left out: Taiwan readings, variant forms, "used in", "see also", surnames and radical descriptions; "(bound form)" labels are dropped; definitions are split at semicolons; explanations over 60 characters are left out.
+- Classifiers ("CL:個|个[ge4]") are written "measure word: 個|个"; the app shows the form of the script being learned.
+- A word's own meaning from the app's word list comes first. A part with no entry but a radical description keeps its meaning from Make Me a Hanzi (see the parts data above).
+
+`tools/build-defs.js` in the app's repository rebuilds the file, so the change can be repeated exactly.
