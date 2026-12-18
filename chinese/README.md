@@ -44,6 +44,7 @@ Changed from `dictionary.txt`, first in November 2026:
 
 - Only the characters in the app's word list, and the parts they break into, are kept.
 - Only the decomposition, the stroke-to-part matches, the first pinyin, the meaning (cut to its first sense) and, for sound-meaning characters, which part gives the meaning and which the sound, are kept, in a shorter form. The etymology hints are left out.
+- A few pronunciations are corrected where the dictionary's first pinyin isn't the usual one for the character on its own: 卜 bǔ (not bo, its reading in 萝卜), 子 zǐ (not the suffix zi), 只 zhǐ (not zhī), 宀 mián (not gài), 卓 zhuó (not zhuō), and 丷 bā with the meaning "eight (八 on top)" (not ha, "kwukyel") (changed December 2026).
 - Side forms are marked with the full character they stand for, and each part is marked as learnable (it has stroke data) and as common (in the 3,500 common characters of the Table of General Standard Chinese Characters).
 
 `tools/build-parts.js` in the app's repository rebuilds the file, so the change can be repeated exactly.
