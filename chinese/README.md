@@ -65,6 +65,8 @@ Changed from audio-cmn, first in November 2026:
 
 - Only the recordings the app uses are kept, renamed: a word by its characters (朋友.mp3), a syllable by its pinyin and tone number (ai4.mp3).
 - A single character or part read its usual way (the first reading pypinyin lists) plays its character recording by Yue Tan; one read another way, with no character recording (most parts), or whose character recording uses another reading (爪, recorded as zhuǎ; changed 21 November 2026), plays the syllable of the app's pinyin; a neutral-tone one its character recording. (Changed 20 November 2026: before, every single character played its syllable.)
+- A traditional character plays the same recording as its simplified form (認 as 认), as a part too; before, it played its syllable (changed December 2026).
+- The syllable ren4 is cut short at the end, so a character read rèn with no recording of its own (刃) plays Yue Tan's recording of 认 instead (December 2026).
 
 The Lingua Libre recordings are converted from WAV to the same MP3 format, with the silence at the start trimmed (the end kept whole, so soft endings aren't cut) and the loudness evened out.
 
