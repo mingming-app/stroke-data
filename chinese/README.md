@@ -44,6 +44,7 @@ Changed from `dictionary.txt`, first in November 2026:
 
 - Only the characters in the app's word list, and the parts they break into, are kept.
 - Only the decomposition, the stroke-to-part matches, the first pinyin, the meaning (cut to its first sense) and, for sound-meaning characters, which part gives the meaning and which the sound, are kept, in a shorter form. The etymology hints are left out.
+- Four traditional characters get their own meaning instead of the first sense of the simplified character they merged into (December 2026): 機 machine (not 机's "desk"), 係 to relate to (not 系's "system"), 幾 how many (not 几's "small table"), 裡 inside (not 里's "unit of distance").
 - Side forms are marked with the full character they stand for, and each part is marked as learnable (it has stroke data) and as common (in the 3,500 common characters of the Table of General Standard Chinese Characters).
 
 `tools/build-parts.js` in the app's repository rebuilds the file, so the change can be repeated exactly.
