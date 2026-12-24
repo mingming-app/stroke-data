@@ -44,7 +44,7 @@ Changed from `dictionary.txt`, first in November 2026:
 
 - Only the characters in the app's word list, and the parts they break into, are kept.
 - Only the decomposition, the stroke-to-part matches, the first pinyin, the meaning (cut to its first sense) and, for sound-meaning characters, which part gives the meaning and which the sound, are kept, in a shorter form. The etymology hints are left out.
-- A few pronunciations are corrected where the dictionary's first pinyin isn't the usual one for the character on its own: 卜 bǔ (not bo, its reading in 萝卜), 子 zǐ (not the suffix zi), 只 zhǐ (not zhī), 宀 mián (not gài), 卓 zhuó (not zhuō), and 丷 bā with the meaning "eight (八 on top)" (not ha, "kwukyel") (changed December 2026).
+- A few pronunciations are corrected where the dictionary's first pinyin isn't the usual one for the character on its own: 卜 bǔ (not bo, its reading in 萝卜), 子 zǐ (not the suffix zi), 只 zhǐ (not zhī), 宀 mián (not gài), 卓 zhuó (not zhuō), and 丷 bā with the meaning "eight (八 on top)" (not ha, "kwukyel"); 臱, which has no meaning in the dictionary, is given "out of sight (old)" (changed December 2026).
 - Side forms are marked with the full character they stand for, and each part is marked as learnable (it has stroke data) and as common (in the 3,500 common characters of the Table of General Standard Chinese Characters).
 
 `tools/build-parts.js` in the app's repository rebuilds the file, so the change can be repeated exactly.
@@ -58,6 +58,7 @@ Changed from `dictionary.txt`, first in November 2026:
 - **audio-cmn** by Hugo Lopez et al. (PLIDAM, INALCO): https://github.com/hugolpz/audio-cmn, 64k files. Licence: Creative Commons Attribution-ShareAlike (CC BY-SA), as audio-cmn states for both sets (https://creativecommons.org/licenses/by-sa/4.0/; the version of the original pack's licence is still to be confirmed from its readme, http://packs.shtooka.net/cmn-caen-tan/readme.txt, offline on 20 Nov 2026).
   - HSK words and characters read by **Yue Tan** (from the Shtooka project's cmn-caen-tan pack, recorded with Nicolas Vion's software).
   - Mandarin syllables in each tone ("syllabs v.2") read by **Chen Wang**.
+- **Google Text-to-Speech** (Chirp 3 HD, voice Kore), December 2026: sixteen words neither set below or above has (超市, 大学生, 家人, 开车, 那儿, 男朋友, 你好, 女朋友, 手机, 说话, 星期天, 早上, 这儿, 做饭, 中学生, 没事), made for this app.
 - **Lingua Libre** (https://lingualibre.org), on Wikimedia Commons: seven words audio-cmn lacks (北京, 不客气, 出租车, 打电话, 下雨, 中国, 哪儿), read by **CanonNi**, files "LL-Q9192 (cmn)-CanonNi-<word>.wav". Licence: CC0 (public domain).
 
 ## Changes
@@ -65,7 +66,7 @@ Changed from `dictionary.txt`, first in November 2026:
 Changed from audio-cmn, first in November 2026:
 
 - Only the recordings the app uses are kept, renamed: a word by its characters (朋友.mp3), a syllable by its pinyin and tone number (ai4.mp3).
-- A single character or part read its usual way (the first reading pypinyin lists) plays its character recording by Yue Tan; one read another way, with no character recording (most parts), or whose character recording uses another reading (爪, recorded as zhuǎ; changed 21 November 2026) or sounds like another tone (哪, whose recording only falls, like nà; changed 24 December 2026), plays the syllable of the app's pinyin; a neutral-tone one its character recording. (Changed 20 November 2026: before, every single character played its syllable.)
+- A single character or part read its usual way (the first reading pypinyin lists) plays its character recording by Yue Tan; one read another way, with no character recording (most parts), or whose character recording uses another reading (爪, recorded as zhuǎ; changed 21 November 2026) or sounds like another tone (哪, whose recording only falls, like nà; changed 24 December 2026) or whose recording is another pronunciation (还, recorded as huán, shown as hái; 24 December 2026), plays the syllable of the app's pinyin; a neutral-tone one its character recording. (Changed 20 November 2026: before, every single character played its syllable.)
 - A traditional character plays the same recording as its simplified form (認 as 认), as a part too; before, it played its syllable (changed December 2026).
 - The syllable ren4 is cut short at the end, so a character read rèn with no recording of its own (刃) plays Yue Tan's recording of 认 instead (December 2026).
 
