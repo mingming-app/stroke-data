@@ -93,6 +93,7 @@ Changed from CC-CEDICT, first in December 2026:
 - Only the words in the app's word list and the parts it teaches are kept (both a word's characters must match, so 和 doesn't pick up the variants 咊 or 龢), grouped by pronunciation: the pinyin the app shows first, then the dictionary's other pronunciations (觉 jué, then jiào), with their pinyin written in tone marks. Proper nouns (capitalised pinyin, 和 He2 "Japan") are left out next to an ordinary entry.
 - Notes for specialists are left out: Taiwan readings, variant forms, "used in", "see also", surnames and radical descriptions; "(bound form)" labels are dropped; definitions are split at semicolons; explanations over 60 characters are left out.
 - Classifiers ("CL:個|个[ge4]") are written "measure word: 個|个"; the app shows the form of the script being learned.
+- `DEFS_TRAD`: eight parts that are another character when learning Traditional than the simplified word written the same (几 jī "small table", not 幾 "how many"; 里, 面, 干, 系, 厂, 广, 儿) have the pronunciation and meanings of the traditional character, shortened from CC-CEDICT; those of 儿, and the first of 干, follow the Kangxi radicals. Added 25 December 2026.
 - A word's own meaning from the app's word list comes first. A part with no entry but a radical description keeps its meaning from Make Me a Hanzi (see the parts data above).
 
 `tools/build-defs.js` in the app's repository rebuilds the file, so the change can be repeated exactly.
