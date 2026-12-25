@@ -29,6 +29,14 @@ Changed from hanzi-writer-data 2.0.1, first in November 2026:
 
 The stroke shapes themselves are not changed. `tools/build-strokes.js` in the app's repository rebuilds the file from the package, so the change can be repeated exactly.
 
+# Taiwan's strokes: strokes-trad.js
+
+`strokes-trad.js` holds the traditional characters, and parts, that Taiwan writes another way than `strokes.js` has them: another number, order, direction or shape of the strokes. It defines `DATA_TRAD` (like `DATA`) and `PARTS_TRAD` (like `PARTS` in `parts.js`: which part each of these strokes belongs to).
+
+- **Source:** AnimCJK's `graphicsZhHant.txt`, https://github.com/parsimonhi/animCJK (25 November 2026), copyright 2016-2026 FM&SH, derived from Make Me a Hanzi and the Arphic PL KaitiM GB and Big5 fonts, copyright 1999 Arphic Technology Co., Ltd.; and, for the few characters it lacks, `strokes.js`.
+- **Licence:** Arphic Public License (`ARPHICPL.TXT`). `PARTS_TRAD`: GNU LGPL version 3 or later, as `parts.js`.
+- **Changes** (December 2026): only the characters and parts in the app's word list that differ are kept, combined into one JavaScript file; about 40 are put together by hand from strokes of other characters, moved and scaled; strokes are put in the order and direction of Taiwan's Ministry of Education. `tools/build-strokes-trad.js` in the app's repository repeats all of it.
+
 # Parts data
 
 `parts.js` says how each character breaks down into its parts, one level at a time, for the app's Parts first choice and its parts animation. It defines two globals: `PARTS` (for each character: its parts, which part each stroke belongs to, and for a sound-meaning character, which part gives the meaning and which the sound) and `PART_INFO` (for each part: its meaning and pinyin, and for a side form such as 亻, the full character it stands for).
