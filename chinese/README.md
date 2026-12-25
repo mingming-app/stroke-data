@@ -4,6 +4,10 @@
 
 A public copy of this folder is at https://github.com/mingming-app/stroke-data (folder `chinese/`).
 
+## Levels
+
+The files in this folder are for HSK 1's words. `hsk2/` holds the same four files (`strokes.js`, `parts.js`, `defs.js`, `audio.js`) for the words HSK 2 adds (December 2026): only what the HSK 1 files don't have, or have differently, from the same sources, with the same changes and under the same licences as described below. Its recordings are in `audio/` with the others.
+
 ## Source
 
 - **Make Me a Hanzi** by Shaunak Kishore: https://github.com/skishore/makemeahanzi
@@ -44,7 +48,7 @@ Changed from `dictionary.txt`, first in November 2026:
 
 - Only the characters in the app's word list, and the parts they break into, are kept.
 - Only the decomposition, the stroke-to-part matches, the first pinyin, the meaning (cut to its first sense) and, for sound-meaning characters, which part gives the meaning and which the sound, are kept, in a shorter form. The etymology hints are left out.
-- A few pronunciations are corrected where the dictionary's first pinyin isn't the usual one for the character on its own: 卜 bǔ (not bo, its reading in 萝卜), 子 zǐ (not the suffix zi), 只 zhǐ (not zhī), 宀 mián (not gài), 卓 zhuó (not zhuō), and 丷 bā with the meaning "eight (八 on top)" (not ha, "kwukyel"); 臱, which has no meaning in the dictionary, is given "out of sight (old)" (changed December 2026).
+- A few pronunciations are corrected where the dictionary's first pinyin isn't the usual one for the character on its own: 卜 bǔ (not bo, its reading in 萝卜), 子 zǐ (not the suffix zi), 只 zhǐ (not zhī), 宀 mián (not gài), 卓 zhuó (not zhuō), and 丷 bā with the meaning "eight (八 on top)" (not ha, "kwukyel"); 臱, which has no meaning in the dictionary, is given "out of sight (old)", as are 侌 "cloudy (old)" and 氺 "water (at the bottom)" (shuǐ), and a typing error in 遊's meaning is corrected (changed December 2026).
 - Side forms are marked with the full character they stand for, and each part is marked as learnable (it has stroke data) and as common (in the 3,500 common characters of the Table of General Standard Chinese Characters).
 
 `tools/build-parts.js` in the app's repository rebuilds the file, so the change can be repeated exactly.
@@ -58,7 +62,7 @@ Changed from `dictionary.txt`, first in November 2026:
 - **audio-cmn** by Hugo Lopez et al. (PLIDAM, INALCO): https://github.com/hugolpz/audio-cmn, 64k files. Licence: Creative Commons Attribution-ShareAlike (CC BY-SA), as audio-cmn states for both sets (https://creativecommons.org/licenses/by-sa/4.0/; the version of the original pack's licence is still to be confirmed from its readme, http://packs.shtooka.net/cmn-caen-tan/readme.txt, offline on 20 Nov 2026).
   - HSK words and characters read by **Yue Tan** (from the Shtooka project's cmn-caen-tan pack, recorded with Nicolas Vion's software).
   - Mandarin syllables in each tone ("syllabs v.2") read by **Chen Wang**.
-- **Google Text-to-Speech** (Chirp 3 HD, voice Kore), December 2026: sixteen words neither set below or above has (超市, 大学生, 家人, 开车, 那儿, 男朋友, 你好, 女朋友, 手机, 说话, 星期天, 早上, 这儿, 做饭, 中学生, 没事), made for this app.
+- **Google Text-to-Speech** (Chirp 3 HD, voice Kore), December 2026: sixteen words neither set below or above has (超市, 大学生, 家人, 开车, 那儿, 男朋友, 你好, 女朋友, 手机, 说话, 星期天, 早上, 这儿, 做饭, 中学生, 没事), and for HSK 2 21 more (白色, 出国, 打车, 打开, 公交车, 黑色, 红色, 机票, 快要, 绿茶, 绿色, 门票, 奶茶, 男孩儿, 女孩儿, 上网, 网上, 洗手间, 小时候, 药店, 走路) and the particles 得, 地, 着, 过 and 啊 said with a neutral tone (`得-de5.mp3`…), made for this app.
 - **Lingua Libre** (https://lingualibre.org), on Wikimedia Commons: seven words audio-cmn lacks (北京, 不客气, 出租车, 打电话, 下雨, 中国, 哪儿), read by **CanonNi**, files "LL-Q9192 (cmn)-CanonNi-<word>.wav". Licence: CC0 (public domain).
 
 ## Changes
@@ -93,7 +97,7 @@ Changed from CC-CEDICT, first in December 2026:
 - Only the words in the app's word list and the parts it teaches are kept (both a word's characters must match, so 和 doesn't pick up the variants 咊 or 龢), grouped by pronunciation: the pinyin the app shows first, then the dictionary's other pronunciations (觉 jué, then jiào), with their pinyin written in tone marks. Proper nouns (capitalised pinyin, 和 He2 "Japan") are left out next to an ordinary entry.
 - Notes for specialists are left out: Taiwan readings, variant forms, "used in", "see also", surnames and radical descriptions; "(bound form)" labels are dropped; definitions are split at semicolons; explanations over 60 characters are left out.
 - Classifiers ("CL:個|个[ge4]") are written "measure word: 個|个"; the app shows the form of the script being learned.
-- `DEFS_TRAD`: eight parts that are another character when learning Traditional than the simplified word written the same (几 jī "small table", not 幾 "how many"; 里, 面, 干, 系, 厂, 广, 儿) have the pronunciation and meanings of the traditional character, shortened from CC-CEDICT; those of 儿, and the first of 干, follow the Kangxi radicals. Added 25 December 2026.
+- `DEFS_TRAD`: ten parts that are another character when learning Traditional than the simplified word written the same (几 jī "small table", not 幾 "how many"; 里, 面, 干, 系, 厂, 广, 儿, and in HSK 2 周, 离) have the pronunciation and meanings of the traditional character, shortened from CC-CEDICT; those of 儿, and the first of 干, follow the Kangxi radicals. Added 25 December 2026.
 - A word's own meaning from the app's word list comes first. A part with no entry but a radical description keeps its meaning from Make Me a Hanzi (see the parts data above).
 
 `tools/build-defs.js` in the app's repository rebuilds the file, so the change can be repeated exactly.
