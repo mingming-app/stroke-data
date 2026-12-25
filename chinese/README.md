@@ -109,3 +109,11 @@ Changed from CC-CEDICT, first in December 2026:
 - A word's own meaning from the app's word list comes first. For some parts where CC-CEDICT's first meaning is a rare one (阳, 沙), a commoner one, written for the app, comes first (`FIRST` in the tool; 25 December 2026). A part with no entry but a radical description keeps its meaning from Make Me a Hanzi (see the parts data above).
 
 `tools/build-defs.js` in the app's repository rebuilds the file, so the change can be repeated exactly.
+
+# The whole dictionary: all/
+
+`all/` holds every character there are strokes for, and the words written with them, for words outside the app's lists (December 2026). `all/c/000.js` to `3ff.js`: 9,574 characters, each in the file named by its code modulo 1,024, as `{d: strokes and medians, p: its parts (as PARTS), i: its meaning and pinyin as a part (as PART_INFO), m: its meanings (as DEFS), a: its recording (as AUDIO), t, tp, tm: Taiwan's strokes, their parts, and its meanings in Traditional, where they differ}`. `all/dict-1.js` and `dict-2.js`: 110,000 words, one per line: simplified|traditional (empty when the same)|pinyin with tone numbers (^ before a name)|meanings, and for a word of the app's lists |level|pinyin|recording.
+
+The sources, licences and changes are those above for each kind of data: strokes under the Arphic Public License, parts under the GNU LGPL 3 or later, meanings and words under CC BY-SA 4.0. Changes for this folder: strokes are repackaged, not changed, except that in Taiwan's forms the grass top (艹) and 辶 of three strokes are replaced by those of four from 莫 and 過; explanations over 60 characters are shortened when a word has no other meaning; words with a character without strokes, and those longer than 8 characters, are left out. The order of the words follows how common they are in **jieba** 0.42.1's `dict.txt` (https://github.com/fxsjy/jieba, copyright 2013 Sun Junyi, MIT licence).
+
+`tools/build-all.js` in the app's repository rebuilds the folder.
